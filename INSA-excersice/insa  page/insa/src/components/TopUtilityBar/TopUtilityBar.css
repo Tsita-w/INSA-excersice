@@ -1,0 +1,90 @@
+/* src/components/TopUtilityBar/TopUtilityBar.css */
+.top-utility-bar {
+  background-color: #333;
+  color: #fff;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.utility-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.utility-contacts {
+  display: flex;
+  gap: 25px;
+}
+
+.utility-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.utility-icon {
+  color: #e31837;
+  font-size: 14px;
+}
+
+.utility-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.language-switcher {
+  display: flex;
+  border: 1px solid #555;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.language-btn {
+  background: transparent;
+  color: #fff;
+  border: none;
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.language-btn.active {
+  background: #e31837;
+}
+
+.language-btn:not(.active):hover {
+  background: #444;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #e31837;
+}
+
+@media (max-width: 992px) {
+  .utility-contacts {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-utility-bar {
+    display: none; /* Hide on mobile as per INSA's responsive design */
+  }
+}
